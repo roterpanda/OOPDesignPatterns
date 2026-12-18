@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\State;
 
 class DraftState implements State

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use roterpanda\Designpatterns\Behavioural\Command\Undoable\History;
 use roterpanda\Designpatterns\Behavioural\Command\Undoable\HtmlDocument;
 use roterpanda\Designpatterns\Behavioural\Command\Undoable\ItalicCommand;

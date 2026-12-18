@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\SOLID\L;
 
 class Rectangle extends Shape
@@ -7,7 +9,7 @@ class Rectangle extends Shape
     private float $width;
     private float $height;
 
-    public function __construct($width, $height)
+    public function __construct(float $width, float $height)
     {
         $this->width = $width;
         $this->height = $height;

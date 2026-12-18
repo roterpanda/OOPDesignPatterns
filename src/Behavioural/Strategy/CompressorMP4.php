@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\Strategy;
 
 class CompressorMP4 implements ICompressor

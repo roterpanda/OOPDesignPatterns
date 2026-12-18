@@ -1,4 +1,7 @@
 <?php
+
+declare(strict_types=1);
+
 use roterpanda\Designpatterns\Behavioural\Iterator\ShoppingList;
 
 require 'vendor/autoload.php';

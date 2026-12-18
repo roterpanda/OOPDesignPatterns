@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\Template\StrategyPattern;
 use PHPUnit\Event\Runtime\PHP;
 
@@ -28,7 +30,7 @@ class Tea implements Beverage
     private function customerWantsCondiments(): bool
     {
         $input = readline("Would you like lemon with your tea? (y/n)");
-        return strtolower($input) === "y";
+        return strtolower((string) $input) === "y";
     }
 
 

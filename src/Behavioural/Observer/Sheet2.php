@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\Observer;
 
 class Sheet2 implements Observer

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use PHPUnit\Framework\TestCase;
 use roterpanda\Designpatterns\Behavioural\Memento\Editor;
 use roterpanda\Designpatterns\Behavioural\Memento\EditorState;
@@ -7,7 +9,7 @@ use roterpanda\Designpatterns\Behavioural\Memento\EditorState;
 class EditorMementoTest extends TestCase
 {
 
-    public function testEditorRestore()
+    public function testEditorRestore(): void
     {
         $editor = new Editor();
         $editor->setTitle('Original Title');

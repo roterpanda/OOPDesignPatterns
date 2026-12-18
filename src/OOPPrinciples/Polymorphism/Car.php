@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\OOPPrinciples\Polymorphism;
 
 class Car extends Vehicle

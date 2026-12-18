@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\Iterator;
 
 class ArrayIterator implements IIterator
@@ -12,7 +14,7 @@ class ArrayIterator implements IIterator
         $this->shoppingList = $shoppingList;
     }
 
-    public function next()
+    public function next(): void
     {
         $this->index++;
     }

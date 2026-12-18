@@ -1,4 +1,7 @@
 <?php
+
+declare(strict_types=1);
+
 use roterpanda\Designpatterns\Behavioural\Strategy\CompressorMOV;
 use roterpanda\Designpatterns\Behavioural\Strategy\CompressorMP4;
 use roterpanda\Designpatterns\Behavioural\Strategy\OverlayBlackAndWhite;

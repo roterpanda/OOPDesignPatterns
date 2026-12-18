@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\Behavioural\Template\StrategyPattern;
 
 use roterpanda\Designpatterns\Behavioural\Template\StrategyPattern\Beverage;

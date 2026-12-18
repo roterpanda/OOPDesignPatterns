@@ -1,6 +1,8 @@
 <?php
 
-namespace Saschabrandt\Designpatterns\OOPPrinciples\Composition;
+declare(strict_types=1);
+
+namespace roterpanda\Designpatterns\OOPPrinciples\Composition;
 
 use roterpanda\Designpatterns\OOPPrinciples\Composition\Engine;
 use roterpanda\Designpatterns\OOPPrinciples\Composition\Wheel;

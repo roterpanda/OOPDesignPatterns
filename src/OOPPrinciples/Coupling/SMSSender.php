@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace roterpanda\Designpatterns\OOPPrinciples\Coupling;
 
 class SMSSender implements INotificationService

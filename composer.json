@@ -11,6 +11,9 @@
       "name": "Sascha Brandt"
     }
   ],
+  "require": {
+    "php": "^8.4"
+  },
   "require-dev": {
     "phpunit/phpunit": "^12.0"
   }

@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use roterpanda\Designpatterns\Behavioural\Observer\BarChart;
 use roterpanda\Designpatterns\Behavioural\Observer\DataSource;
 use roterpanda\Designpatterns\Behavioural\Observer\Sheet2;
