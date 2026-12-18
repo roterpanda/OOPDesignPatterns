@@ -7,13 +7,10 @@ namespace roterpanda\Designpatterns\Behavioural\State;
 class Document
 {
     private State $state;
-    private UserRoles $currentUserRole;
 
-
-    public function __construct(UserRoles $currentUserRole)
+    public function __construct(private UserRoles $currentUserRole)
     {
         $this->state = new DraftState($this);
-        $this->currentUserRole = $currentUserRole;
     }
 
     public function getState(): State

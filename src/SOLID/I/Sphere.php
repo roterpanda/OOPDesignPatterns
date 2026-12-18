@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\SOLID\I;
 
-class Sphere implements IShape3D
+readonly class Sphere implements IShape3D
 {
     public function __construct(private float $radius)
     {

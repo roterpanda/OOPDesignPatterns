@@ -4,14 +4,11 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\OOPPrinciples\Polymorphism;
 
-class Motorbike extends Vehicle
+readonly class Motorbike extends Vehicle
 {
-    private string $type;
-
-    public function __construct(string $make, string $type)
+    public function __construct(string $make, private string $type)
     {
         parent::__construct($make);
-        $this->type = $type;
     }
 
     public function getType(): string

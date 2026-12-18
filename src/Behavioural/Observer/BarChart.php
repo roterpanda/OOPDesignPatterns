@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\Behavioural\Observer;
 
-class BarChart implements Observer
+readonly class BarChart implements Observer
 {
     public function __construct(private DataSource $dataSource)
     {

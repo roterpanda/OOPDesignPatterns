@@ -4,13 +4,10 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\OOPPrinciples\Polymorphism;
 
-class Vehicle
+readonly class Vehicle
 {
-    private string $make;
-
-    public function __construct(string $make)
+    public function __construct(private string $make)
     {
-        $this->make = $make;
     }
 
     public function start(): void

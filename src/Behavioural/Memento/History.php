@@ -9,33 +9,31 @@ namespace roterpanda\Designpatterns\Behavioural\Memento;
  */
 class History
 {
-    private array $_states = [];
-    private Editor $_editor;
+    private array $states = [];
 
-    public function __construct(Editor $editor)
+    public function __construct(private readonly Editor $editor)
     {
-        $this->_editor = $editor;
     }
 
     public function backup(): void
     {
-        $this->_states[] = $this->_editor->createState();
+        $this->states[] = $this->editor->createState();
     }
 
     public function undo(): void
     {
-        if (empty($this->_states)) {
+        if (empty($this->states)) {
             return;
         }
 
-        $prevState = array_pop($this->_states);
-        $this->_editor->restore($prevState);
+        $prevState = array_pop($this->states);
+        $this->editor->restore($prevState);
     }
 
     public function showHistory(): void
     {
         echo 'History:' . PHP_EOL;
-        foreach ($this->_states as $state) {
+        foreach ($this->states as $state) {
             echo 'Name: ' . $state->getName() . PHP_EOL;
         }
     }

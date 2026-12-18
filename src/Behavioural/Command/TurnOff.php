@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\Behavioural\Command;
 
-class TurnOff implements Command
+readonly class TurnOff implements Command
 {
-    public function __construct(private readonly Light $light)
+    public function __construct(private Light $light)
     {
     }
 

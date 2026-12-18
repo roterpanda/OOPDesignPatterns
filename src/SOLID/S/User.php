@@ -6,13 +6,8 @@ namespace roterpanda\Designpatterns\SOLID\S;
 
 class User
 {
-    public string $username;
-    public string $email;
-
-    public function __construct(string $username, string $email)
+    public function __construct(public string $username, public string $email)
     {
-        $this->username = $username;
-        $this->email = $email;
     }
 
 

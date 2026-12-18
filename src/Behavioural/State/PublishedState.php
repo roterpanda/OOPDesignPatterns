@@ -4,13 +4,10 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\Behavioural\State;
 
-class PublishedState implements State
+readonly class PublishedState implements State
 {
-    private Document $_document;
-
-    public function __construct(Document $document)
+    public function __construct(private Document $document)
     {
-        $this->_document = $document;
     }
 
     public function publish(): void

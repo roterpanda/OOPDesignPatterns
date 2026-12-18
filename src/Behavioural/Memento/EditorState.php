@@ -7,38 +7,33 @@ namespace roterpanda\Designpatterns\Behavioural\Memento;
 /**
  * This class is a memento class. It stores the state of the editor.
  */
-class EditorState
+readonly class EditorState
 {
-    private readonly string $_title;
-    private readonly string $_content;
-
     // State meta data
-    private readonly \DateTimeImmutable $_createdAt;
+    private \DateTimeImmutable $createdAt;
 
-    public function __construct(string $title, string $content)
+    public function __construct(private string $title, private string $content)
     {
-        $this->_title = $title;
-        $this->_content = $content;
-        $this->_createdAt = new \DateTimeImmutable();
+        $this->createdAt = new \DateTimeImmutable();
     }
 
     public function getTitle(): string
     {
-        return $this->_title;
+        return $this->title;
     }
 
     public function getContent(): string
     {
-        return $this->_content;
+        return $this->content;
     }
 
     public function getCreatedAt(): \DateTimeImmutable
     {
-        return $this->_createdAt;
+        return $this->createdAt;
     }
 
     public function getName(): string
     {
-        return $this->_createdAt->format('Y-m-d H:i:s') . ' - ' . $this->_title;
+        return $this->createdAt->format('Y-m-d H:i:s') . ' - ' . $this->title;
     }
 }

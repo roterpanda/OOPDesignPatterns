@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\Behavioural\Template\StrategyPattern;
-use PHPUnit\Event\Runtime\PHP;
 
 class Tea implements Beverage
 {

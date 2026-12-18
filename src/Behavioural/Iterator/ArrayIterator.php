@@ -6,12 +6,10 @@ namespace roterpanda\Designpatterns\Behavioural\Iterator;
 
 class ArrayIterator implements IIterator
 {
-    private ShoppingList $shoppingList;
     private int $index = 0;
 
-    public function __construct(ShoppingList $shoppingList)
+    public function __construct(private readonly ShoppingList $shoppingList)
     {
-        $this->shoppingList = $shoppingList;
     }
 
     public function next(): void

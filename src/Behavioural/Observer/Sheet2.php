@@ -8,7 +8,7 @@ class Sheet2 implements Observer
 {
     private int $total = 0;
 
-    public function __construct(private DataSource $dataSource)
+    public function __construct(private readonly DataSource $dataSource)
     {
     }
 

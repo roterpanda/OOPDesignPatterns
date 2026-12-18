@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\SOLID\D;
 
-class Car
+readonly class Car
 {
     public function __construct(private IEngine $engine)
     {

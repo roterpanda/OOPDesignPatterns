@@ -7,7 +7,7 @@ namespace roterpanda\Designpatterns\OOPPrinciples\Composition;
 use roterpanda\Designpatterns\OOPPrinciples\Composition\Engine;
 use roterpanda\Designpatterns\OOPPrinciples\Composition\Wheel;
 
-class Car
+readonly class Car
 {
     private Engine $engine;
     private Wheel $wheel;

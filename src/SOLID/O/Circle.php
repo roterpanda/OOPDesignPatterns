@@ -6,12 +6,10 @@ namespace roterpanda\Designpatterns\SOLID\O;
 
 class Circle extends Shape
 {
-    private float $radius;
     private ShapeType $type = ShapeType::Circle;
 
-    public function __construct(float $radius = 1.0)
+    public function __construct(private float $radius = 1.0)
     {
-        $this->radius = $radius;
     }
 
     #[\Override]

@@ -4,13 +4,10 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\OOPPrinciples\Coupling;
 
-class Order
+readonly class Order
 {
-    private readonly INotificationService $notificationService;
-
-    public function __construct(INotificationService $notificationService)
+    public function __construct(private INotificationService $notificationService)
     {
-        $this->notificationService = $notificationService;
     }
 
     public function placeOrder(): void

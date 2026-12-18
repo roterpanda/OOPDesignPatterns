@@ -6,10 +6,10 @@ namespace roterpanda\Designpatterns\Behavioural\Command\Undoable;
 
 use roterpanda\Designpatterns\Behavioural\Command\Undoable\Command;
 
-class UndoCommand implements Command
+readonly class UndoCommand implements Command
 {
 
-    public function __construct(private readonly History $history)
+    public function __construct(private History $history)
     {
     }
 

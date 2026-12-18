@@ -4,14 +4,11 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\OOPPrinciples\Polymorphism;
 
-class Car extends Vehicle
+readonly class Car extends Vehicle
 {
-    private int $numberOfDoors;
-
-    public function __construct(string $make, int $numberOfDoors)
+    public function __construct(string $make, private int $numberOfDoors)
     {
         parent::__construct($make);
-        $this->numberOfDoors = $numberOfDoors;
     }
 
     public function getNumberOfDoors(): int

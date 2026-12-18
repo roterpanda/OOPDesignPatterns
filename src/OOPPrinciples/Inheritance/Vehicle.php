@@ -4,19 +4,15 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\OOPPrinciples\Inheritance;
 
-class Vehicle
+readonly class Vehicle
 {
-    private string $make;
-    private string $model;
-    private string $color;
-    private int $year;
-
-    public function __construct(string $make, string $model, string $color, int $year)
+    public function __construct(
+        private string $make,
+        private string $model,
+        private string $color,
+        private int $year
+    )
     {
-        $this->make = $make;
-        $this->model = $model;
-        $this->color = $color;
-        $this->year = $year;
     }
 
     public function getMake(): string

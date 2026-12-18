@@ -4,13 +4,10 @@ declare(strict_types=1);
 
 namespace roterpanda\Designpatterns\SOLID\S;
 
-class UserService
+readonly class UserService
 {
-    private EmailSender $emailSender;
-
-    public function __construct(EmailSender $emailSender)
+    public function __construct(private EmailSender $emailSender)
     {
-        $this->emailSender = $emailSender;
     }
 
     public function register(User $user): void
